@@ -18,14 +18,14 @@ window.SITE = {
 
   // Clients: site visits (sopralluogo), quotes and project requests ONLY
   clients: {
-    whatsapp: "393512301748",
-    email: "baoubassaconsult@gmail.com"
+    whatsapp: "393403790799",
+    email: "emmecicostruzioni@yahoo.com"
   },
 
   // Jobs: applicants ONLY (used on the Jobs page and its bottom bar)
   jobs: {
-    whatsapp: "393792888394",
-    email: "baoubassarecrut@gmail.com"
+    whatsapp: "393403790799",
+    email: "emmecicostruzioni@yahoo.com"
   },
 
   // Prefilled messages (WhatsApp text and email subject)
