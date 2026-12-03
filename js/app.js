@@ -19,7 +19,7 @@
   if (header) {
     header.innerHTML =
       '<div class="hdr-inner wrap">' +
-      '<a class="brand" href="index.html"><img src="img/logo.webp" width="34" height="34" alt="">' + S.brand + "</a>" +
+      '<a class="brand" href="index.html"><img src="img/logo.webp" width="46" height="46" alt="">' + S.brand + "</a>" +
       '<nav class="nav" id="nav" aria-label="Menu"><button class="nav-close" type="button" aria-label="Close">&times;</button>' +
       NAV.map(function (n) {
         return '<a href="' + n[0] + '"' + (n[1] === page ? ' aria-current="page"' : "") +
